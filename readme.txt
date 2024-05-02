@@ -3,7 +3,7 @@
 Contributors:      giuse
 Donate link: buymeacoffee.com/josem
 Requires at least: 4.6
-Tested up to: 7.2
+Tested up to:      6.5
 Requires PHP:      5.6
 Stable tag:        0.0.2
 License:           GPLv2 or later
