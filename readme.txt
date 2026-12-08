@@ -3,9 +3,9 @@
 Contributors:      giuse
 Donate link: buymeacoffee.com/josem
 Requires at least: 4.6
-Tested up to:      6.5
+Tested up to: 7.2
 Requires PHP:      5.6
-Stable tag:        0.0.1
+Stable tag:        0.0.2
 License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 Tags:              custom post type, front page
@@ -26,6 +26,9 @@ It lets you set a custom post type as a front page.
 
 
 == Changelog ==
+
+= 0.0.2 =
+* Fix: missing page title
 
 = 0.0.1 =
 *Initial release

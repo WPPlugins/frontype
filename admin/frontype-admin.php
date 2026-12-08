@@ -6,7 +6,7 @@ add_filter( 'wp_dropdown_pages', function( $select ){
   if( !isset( $_GET['ftype'] ) ){
     $page_on_front = get_site_option( 'page_on_front' );
     $post = get_post( esc_attr( $page_on_front ) );
-    if( $post && is_object( $post ) && 'page' !== $page_on_front->post_type ){
+    if( $post && is_object( $post ) && 'page' !== $post->post_type ){
       return str_replace( '</select>','<option value="'.esc_attr( $page_on_front ).'" selected>'.esc_html( $post->post_title ).'</option></select>',$select );
     }
     return $select;

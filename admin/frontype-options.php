@@ -1,5 +1,6 @@
 <?php
 defined( 'ABSPATH' ) || exit;
+$title = __( 'Reading Settings' );
 $post_types = get_post_types( array( 'publicly_queryable' => true,'public' => true ),'names','or' );
 $page_on_front = get_option( 'page_on_front' );
 $post_type_saved = $page_on_front && absint( $page_on_front ) > 0 ? get_post_type( $page_on_front ) : 'page';
